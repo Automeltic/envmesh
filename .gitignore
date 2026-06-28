@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+*.env.local
+*.log
+.DS_Store
+coverage/
+.envmesh/master.key
+.envmesh/*.db
+.envmesh/*.db-journal
+.envmesh/store-configs/
+.envmesh/encrypted/
+test/tmp/
